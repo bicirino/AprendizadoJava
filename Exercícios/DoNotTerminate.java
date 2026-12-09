@@ -1,0 +1,6 @@
+/**
+ * DoNotTerminate
+ */
+public class DoNotTerminate {
+
+}
